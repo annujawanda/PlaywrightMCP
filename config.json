@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": ["@playwright/mcp@latest"]
+    },
+
+    "mysql": {
+      "command": "C:/Users/annu1/AppData/Local/Programs/Python/Python313/Scripts/uv",
+      "args": [
+        "--directory",
+        "C:/Users/annu1/AppData/Local/Programs/Python/Python313/Lib/site-packages",
+        "run",
+        "mysql_mcp_server"
+      ],
+      "env": {
+        "MYSQL_HOST": "127.0.0.1",
+        "MYSQL_PORT": "3306",
+        "MYSQL_USER": "annujawanda",
+        "MYSQL_PASSWORD": "",
+        "MYSQL_DATABASE": "Customers"
+      }
+    }
+  }
+}
